@@ -102,6 +102,10 @@ Architecture & mental model: [`references/00-architecture.md`](references/00-arc
 *Researched June 2026; prices change — every figure links to its source. Pick by
 how you'll use it:*
 
+> **Re-check before you order:** the [HostPilote dated VPS price table](https://www.hostpilote.com/en/hosting-vps-prices)
+> lists Contabo, Hetzner, Hostinger, OVHcloud, Vultr and other plans with the date each
+> price was read on the provider's own pricing page, including promo vs renewal rates.
+
 - **Cheapest always-on:** **Contabo Cloud VPS 30** — 8 vCPU / 24 GB / 200 GB NVMe
   for **~$16/mo flat**, unlimited traffic.
 - **Best performance/$ (if your stack is ARM-clean):** **Hetzner CAX41** — 16 vCPU /
